@@ -2,10 +2,10 @@
 setlocal enabledelayedexpansion
 
 cd /d "%~dp0"
-title Team Fruitbasket - Master Pipeline Launcher
+title EEG Audiovisual Retrieval - Master Pipeline Launcher
 
 echo ======================================================================
-echo       TEAM FRUITBASKET: EEG MIND READING RETRIEVAL PIPELINE
+echo       EEG AUDIOVISUAL RETRIEVAL: EEG MIND READING RETRIEVAL PIPELINE
 echo ======================================================================
 echo.
 
@@ -116,8 +116,8 @@ exit /b 0
 if not defined PYTHON_PATH (
     if exist "%USERPROFILE%\.conda\envs\test\python.exe" (
         set PYTHON_PATH=%USERPROFILE%\.conda\envs\test\python.exe
-    ) else if exist "%USERPROFILE%\.conda\envs\fruitbasket\python.exe" (
-        set PYTHON_PATH=%USERPROFILE%\.conda\envs\fruitbasket\python.exe
+    ) else if exist "%USERPROFILE%\.conda\envs\eeg-retrieval\python.exe" (
+        set PYTHON_PATH=%USERPROFILE%\.conda\envs\eeg-retrieval\python.exe
     ) else (
         set PYTHON_PATH=python
     )

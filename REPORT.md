@@ -1,6 +1,6 @@
 # Technical Report: Decoding Human EEG to Video-Audio Stimuli via Spatio-Temporal Foundation Models and Anti-Hubness Metric Learning
 
-**Team Name:** Team Fruitbasket  
+**Project:** EEG Audiovisual Retrieval  
 **Challenge:** EEG Mind Reading Retrieval Challenge  
 **Date:** October 2026  
 **Primary Language & Framework:** Python 3.11, PyTorch 2.6 (CUDA 12.4)  
@@ -30,7 +30,7 @@ Random guessing yields a Top-1 accuracy of $1/102 \approx 0.98\%$, a Top-5 accur
 
 ## 2. Public Pretrained Foundation Models
 
-In strict adherence to the competition guidelines, all external models used were released publicly before the hackathon and are accessible to all participants:
+In strict adherence to the benchmark guidelines, all external models used are publicly released open-source backbones:
 
 | Model | Checkpoint / Identifier | Architecture | Modality & Feature Spec | Source / Release |
 |:---|:---|:---|:---|:---|
@@ -129,7 +129,7 @@ ng Blend:
 | **Random Baseline** | — | — | 1.00% | 0.98% (1/408) | 4.90% (20/408) | 51.5 |
 | **Exp 4 (DINOv2 + CLAP)** | DINOv2 L11 | CLAP | 6.87% | 11.27% (46/408) | 30.64% (125/408) | 13.0 |
 | **V-JEPA 2 (8 Sub-Clips)** | V-JEPA 2 | CLAP | 10.31% | 14.46% (59/408) | 37.99% (155/408) | 9.5 |
-| **Team Fruitbasket 2-Way Blend** | **DINOv2 + V-JEPA 2** | **CLAP** | **10.82%** | **16.18% (66/408)** | **41.91% (171/408)** | **7.8** |
+| **2-Way Simplex Blend** | **DINOv2 + V-JEPA 2** | **CLAP** | **10.82%** | **16.18% (66/408)** | **41.91% (171/408)** | **7.8** |
 | *Optional 3-Way Tri-Blend* | *DINO + V-JEPA + ViEEG* | *CLAP* | *11.00%* | *16.18% (66/408)* | *41.42% (169/408)* | *7.8* |
 
 #### Public Test Per-Subject Performance (408 Total Trials):
@@ -158,7 +158,7 @@ ng Blend:
 
 ## 5. Verification and Compliance Checklist
 
-| Hackathon Requirement | Status | Verification Detail |
+| Benchmark Requirement | Status | Verification Detail |
 |:---|:---:|:---|
 | **Python 3.11 Environment** | **PASSED** | Codebase developed and tested on Python 3.11 / 3.10 with PyTorch 2.6. |
 | **Public Pre-Trained Models** | **PASSED** | Meta V-JEPA 2, Meta DINOv2, and LAION CLAP; all open-source & released before the event. |

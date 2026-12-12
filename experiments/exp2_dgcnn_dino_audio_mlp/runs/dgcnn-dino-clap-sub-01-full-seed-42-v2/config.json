@@ -1,6 +1,6 @@
 {
-  "data_root": "/sc/home/aman.raut/team-fruitbasket-eeg-mindreading-challenge",
-  "output_root": "/sc/home/aman.raut/team-fruitbasket-eeg-mindreading-challenge/experiments/exp2_dgcnn_dino_audio_mlp/runs",
+  "data_root": "/sc/home/aman.raut/eeg-audiovisual-retrieval",
+  "output_root": "/sc/home/aman.raut/eeg-audiovisual-retrieval/experiments/exp2_dgcnn_dino_audio_mlp/runs",
   "run_name": "dgcnn-dino-clap-sub-01-full-seed-42-v2",
   "subject": 1,
   "audio_model": "clap",

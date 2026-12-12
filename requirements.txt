@@ -1,5 +1,5 @@
 # ==============================================================================
-# Team Fruitbasket — EEG Mindreading Challenge
+# EEG Audiovisual Retrieval
 # Python 3.11 Requirements Specification
 # ==============================================================================
 

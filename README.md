@@ -1,4 +1,4 @@
-# Team Fruitbasket — EEG Mindreading Retrieval Challenge
+# EEG Audiovisual Retrieval
 
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
 [![PyTorch 2.6 CUDA 12.4](https://img.shields.io/badge/PyTorch-2.6%20%2B%20CUDA%2012.4-orange.svg)](https://pytorch.org/)
@@ -20,7 +20,7 @@ Evaluated across 408 public test trials (`sub-01` to `sub-04`) against the 102-c
 | **Chance Baseline** | — | — | 1.00% | 0.98% (4/408) | 4.90% (20/408) | 51.5 |
 | **Exp 4 (Standalone)** | DINOv2 Layer 11 | CLAP (512-D) | 6.87% | 11.27% (46/408) | 30.64% (125/408) | 13.0 |
 | **V-JEPA 2 (Standalone)** | V-JEPA 2 (8 Sub-Clips) | CLAP (512-D) | 10.31% | 14.46% (59/408) | 37.99% (155/408) | 9.5 |
-| **Team Fruitbasket 2-Way Blend** | **DINOv2 + V-JEPA 2** | **CLAP (512-D)** | **10.82%** | **16.18% (66/408)** | **41.91% (171/408)** | **7.8** |
+| **2-Way Simplex Blend** | **DINOv2 + V-JEPA 2** | **CLAP (512-D)** | **10.82%** | **16.18% (66/408)** | **41.91% (171/408)** | **7.8** |
 | *Optional 3-Way Tri-Blend* | *DINO + V-JEPA + ViEEG* | *CLAP (512-D)* | *11.00%* | *16.18% (66/408)* | *41.42% (169/408)* | *7.8* |
 
 > **Performance Gain:** The 2-Way Blend achieves **16.18% Top-1 Accuracy** (**>16× random chance**) and reduces median candidate rank from **51.5 down to 7.8**.
@@ -154,7 +154,7 @@ run_all.bat --all
 ## 4. Repository Layout
 
 ```text
-team-fruitbasket-eeg-mindreading-challenge/
+eeg-audiovisual-retrieval/
 ├── run_all.bat                         # Master root launcher (Interactive & CLI flags)
 ├── run_blend.py                        # Standalone 1-Click reproduction script (5 seconds)
 ├── README.md                           # Technical overview & reproduction guide

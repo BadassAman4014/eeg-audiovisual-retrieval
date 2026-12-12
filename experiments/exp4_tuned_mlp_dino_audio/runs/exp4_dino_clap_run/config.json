@@ -1,6 +1,6 @@
 {
-  "data_root": "/sc/home/aman.raut/team-fruitbasket-eeg-mindreading-challenge",
-  "output_root": "/sc/home/aman.raut/team-fruitbasket-eeg-mindreading-challenge/experiments/exp4_tuned_mlp_dino_audio/runs",
+  "data_root": "/sc/home/aman.raut/eeg-audiovisual-retrieval",
+  "output_root": "/sc/home/aman.raut/eeg-audiovisual-retrieval/experiments/exp4_tuned_mlp_dino_audio/runs",
   "run_name": "exp4_dino_clap_run",
   "subjects": [
     1,

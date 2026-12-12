@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""1-Click Reproduction Script for Team Fruitbasket's Winning 2-Way Blend.
+"""1-Click Reproduction Script for 2-Way Simplex Blend.
 
 Ensemble:
   35.0% Exp4 (DINOv2 + CLAP MLP) + 65.0% V-JEPA 2 (8 Temporal Sub-Clips + CLAP)
@@ -37,7 +37,7 @@ def main():
     ]
 
     print("=" * 80)
-    print("  TEAM FRUITBASKET: Running 2-Way Blend Reproduction")
+    print("  EEG AUDIOVISUAL RETRIEVAL: Running 2-Way Blend Reproduction")
     print("  Command: " + " ".join(cmd))
     print("=" * 80)
     res = subprocess.run(cmd)

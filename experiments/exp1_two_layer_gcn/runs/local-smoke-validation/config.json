@@ -1,6 +1,6 @@
 {
-  "data_root": "C:\\Users\\amanr\\Desktop\\team-fruitbasket-eeg-mindreading-challenge",
-  "output_root": "C:\\Users\\amanr\\Desktop\\team-fruitbasket-eeg-mindreading-challenge\\experiments\\exp1_two_layer_gcn\\runs",
+  "data_root": "C:\\Users\\amanr\\Desktop\\eeg-audiovisual-retrieval",
+  "output_root": "C:\\Users\\amanr\\Desktop\\eeg-audiovisual-retrieval\\experiments\\exp1_two_layer_gcn\\runs",
   "run_name": "local-smoke-validation",
   "subject": 1,
   "stim_cache": "cache/stim/vis_alexnet_k256.npz",

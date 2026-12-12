@@ -4,11 +4,11 @@ Set-Location $RepoRoot
 
 $env:KMP_DUPLICATE_LIB_OK = "TRUE"
 $TestEnv = Join-Path $HOME ".conda\envs\test\python.exe"
-$FruitbasketEnv = Join-Path $HOME ".conda\envs\fruitbasket\python.exe"
+$ProjectEnv = Join-Path $HOME ".conda\envs\eeg-retrieval\python.exe"
 if (Test-Path $TestEnv) {
     $PythonPath = $TestEnv
-} elseif (Test-Path $FruitbasketEnv) {
-    $PythonPath = $FruitbasketEnv
+} elseif (Test-Path $ProjectEnv) {
+    $PythonPath = $ProjectEnv
 } else {
     $PythonPath = "python"
 }

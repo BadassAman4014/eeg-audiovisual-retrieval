@@ -1,6 +1,6 @@
 {
-  "data_root": "C:\\Users\\amanr\\Desktop\\Team_Schubki",
-  "output_root": "C:\\Users\\amanr\\Desktop\\Team_Schubki\\experiments\\exp4_tuned_mlp_dino_audio\\runs",
+  "data_root": "C:\\Users\\amanr\\Desktop\\eeg-audiovisual-retrieval",
+  "output_root": "C:\\Users\\amanr\\Desktop\\eeg-audiovisual-retrieval\\experiments\\exp4_tuned_mlp_dino_audio\\runs",
   "run_name": "exp4_dino_clap_retrain",
   "subjects": [
     1,

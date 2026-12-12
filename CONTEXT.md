@@ -1,6 +1,6 @@
 # CONTEXT.md — Project Technical Reference Manual
-## Team Fruitbasket — EEG Mindreading Challenge
-**GitHub Repository:** `team-fruitbasket-eeg-mindreading-challenge`  
+## EEG Audiovisual Retrieval
+**GitHub Repository:** `eeg-audiovisual-retrieval`  
 **Challenge:** Multimodal EEG-to-Video/Audio Retrieval Challenge  
 **Environment:** Python 3.11 | PyTorch 2.6 (CUDA 12.4)  
 **Deliverables:** `submissions/sub-05_ranked_candidate_list.npy`, `submissions/sub-06_ranked_candidate_list.npy`, `submissions/final_submission_blend.zip`
@@ -26,9 +26,9 @@ The **EEG Mind Reading Retrieval Challenge** is an international machine learnin
 4. **Geometric Hubness:** In high-dimensional contrastive embedding spaces, certain candidate vectors become topological "hubs" that falsely appear close to multiple queries.
 
 ### 1.4 Benchmark Highlights
-Our solution, **Team Fruitbasket 2-Way Simplex Blend**, achieves state-of-the-art retrieval performance across all public benchmark subjects (`sub-01` to `sub-04`, 408 trials):
+Our solution, **2-Way Simplex Blend**, achieves state-of-the-art retrieval performance across all public benchmark subjects (`sub-01` to `sub-04`, 408 trials):
 
-| Metric | Random Chance Baseline | Exp 4 Standalone | V-JEPA 2 Standalone | **Team Fruitbasket 2-Way Blend** |
+| Metric | Random Chance Baseline | Exp 4 Standalone | V-JEPA 2 Standalone | **2-Way Simplex Blend** |
 |:---|:---:|:---:|:---:|:---:|
 | **Held-Out Validation Top-1** | 1.00% | 6.87% | 10.31% | **10.82%** (63 / 582) |
 | **Public Test Top-1 Accuracy** | 0.98% (4 / 408) | 11.27% (46 / 408) | 14.46% (59 / 408) | **16.18% (66 / 408)** |
@@ -111,7 +111,7 @@ Selected by an exhaustive grid search over $\alpha \in [0.0, 1.0]$ evaluated str
 ## 3. Directory Layout & Repository Map
 
 ```text
-team-fruitbasket-eeg-mindreading-challenge/
+eeg-audiovisual-retrieval/
 │
 ├── run_all.bat                         # MASTER ROOT LAUNCHER (Interactive & Automated)
 ├── run_blend.py                        # Standalone 1-Click reproduction Python script (5s)
@@ -243,7 +243,7 @@ team-fruitbasket-eeg-mindreading-challenge/
 
 ## 5. Strict Compliance & Integrity Guarantees
 
-Our pipeline adheres strictly to all hackathon rules:
+Our pipeline adheres strictly to all benchmark rules:
 
 | Guideline | Enforcement Mechanism |
 |:---|:---|
@@ -252,7 +252,7 @@ Our pipeline adheres strictly to all hackathon rules:
 | **No Test Template Matching** | Test recordings of `sub-01..04` are never used as templates or reference prototypes to match test recordings of `sub-05..06`. |
 | **Row Order Preservation** | Predictions maintain exact 1-to-1 correspondence with test recordings: row $i$ in `sub-05_ranked_candidate_list.npy` corresponds to row $i$ in `tst/sub-05_tst.npy`. |
 | **Format Compliance** | Outputs are integer arrays of shape `(102, 102)` containing candidate IDs `1001` through `1102` (not zero-indexed `0..101`). |
-| **Pretrained Model Legitimacy** | Uses only open-source foundation backbones (Meta V-JEPA 2, Meta DINOv2, LAION CLAP) released publicly before the hackathon. |
+| **Pretrained Model Legitimacy** | Uses only publicly released open-source foundation backbones (Meta V-JEPA 2, Meta DINOv2, LAION CLAP). |
 | **Clean Packaging** | Raw video files (`*.mp4`, `*.mkv`) and raw frame directories are excluded via `.gitignore`. Precomputed feature tensors and trained weights are retained. |
 
 ---
@@ -261,7 +261,7 @@ Our pipeline adheres strictly to all hackathon rules:
 
 ### 6.1 Environment Setup (Python 3.11 Conda)
 ```powershell
-# 1. Create conda environment named "test" (or "fruitbasket")
+# 1. Create conda environment named "test" (or "eeg-retrieval")
 conda create -n test python=3.11 -y
 conda activate test
 
@@ -289,7 +289,7 @@ To retrain Exp4, retrain V-JEPA 2, run the simplex blend sweep, and package the 
 ```powershell
 .\run_all.bat --all
 ```
-*(Or run [run_all.bat](file:///c:/Users/amanr/Desktop/Team_Schubki/run_all.bat) interactively and select Option `1`)*
+*(Or run `run_all.bat` interactively and select Option `1`)*
 
 ### 6.4 Modular Component Tasks
 - **Train Exp4 Only:** `.\run_all.bat --exp4` or `.\scripts\run_exp4.bat`
@@ -322,7 +322,7 @@ The public test set comprises 408 trials across subjects `sub-01` to `sub-04` ev
 2. **Conda Python Environment Resolution:**
    - The launcher scripts automatically search for Python in the following priority:
      1. `%USERPROFILE%\.conda\envs\test\python.exe`
-     2. `%USERPROFILE%\.conda\envs\fruitbasket\python.exe`
+     2. `%USERPROFILE%\.conda\envs\eeg-retrieval\python.exe`
      3. Active system `python` in PATH
    - To force a specific Python executable, set `PYTHON_PATH` before calling the scripts:
      ```bat

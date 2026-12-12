@@ -1,6 +1,6 @@
 {
-  "data_root": "C:\\Users\\amanr\\Documents\\GitHub\\team-fruitbasket-eeg-mindreading-challenge",
-  "output_root": "C:\\Users\\amanr\\Documents\\GitHub\\team-fruitbasket-eeg-mindreading-challenge\\experiments\\exp4_tuned_mlp_dino_audio\\runs",
+  "data_root": "C:\\Users\\amanr\\Documents\\GitHub\\eeg-audiovisual-retrieval",
+  "output_root": "C:\\Users\\amanr\\Documents\\GitHub\\eeg-audiovisual-retrieval\\experiments\\exp4_tuned_mlp_dino_audio\\runs",
   "run_name": "exp4_dinov2_video_only",
   "subjects": [
     1,

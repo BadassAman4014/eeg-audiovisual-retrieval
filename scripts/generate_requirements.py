@@ -28,7 +28,7 @@ for line in lines:
 clean_reqs.sort(key=lambda x: x[0].lower())
 
 with open("requirements.txt", "w", encoding="utf-8") as f:
-    f.write("# Environment: fruitbasket\n")
+    f.write("# Environment: eeg-retrieval\n")
     f.write("# Compatible with Python 3.11 / 3.10\n")
     f.write("# PyTorch with CUDA 12.4 enabled\n\n")
     for pkg, ver in clean_reqs:

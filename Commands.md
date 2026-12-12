@@ -1,4 +1,4 @@
-# Team Fruitbasket — EEG Mindreading Challenge — Master Command Reference
+# EEG Audiovisual Retrieval — Master Command Reference
 
 This document contains all commands required to reproduce, train, blend, evaluate, and package the final winning solutions with **zero external dependencies**.
 
@@ -9,7 +9,7 @@ This document contains all commands required to reproduce, train, blend, evaluat
 Uses the precomputed held-out and test score matrices already packaged in the repository. No GPU training needed.
 
 ```bash
-cd ~/team-fruitbasket-eeg-mindreading-challenge
+cd ~/eeg-audiovisual-retrieval
 
 # Execute 1-click reproduction
 python run_blend.py
@@ -35,7 +35,7 @@ python run_blend.py
 Only **one launcher script** is kept in the root folder:
 
 ```powershell
-cd C:\Users\amanr\Desktop\team-fruitbasket-eeg-mindreading-challenge
+cd C:\Users\amanr\Desktop\Projects\eeg-audiovisual-retrieval
 
 # Interactive Mode:
 .\run_all.bat
@@ -179,7 +179,7 @@ python experiments/blend_exp4_vjepa.py \
 ## 4. Directory Layout Reference
 
 ```text
-team-fruitbasket-eeg-mindreading-challenge/
+eeg-audiovisual-retrieval/
 ├── run_all.bat                         # ONLY script in root (interactive & automated launcher)
 ├── run_blend.py                        # Standalone 1-Click reproduction Python script
 ├── README.md                           # Comprehensive documentation & results

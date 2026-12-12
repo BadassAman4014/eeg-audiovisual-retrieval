@@ -6,8 +6,8 @@ set KMP_DUPLICATE_LIB_OK=TRUE
 if not defined PYTHON_PATH (
     if exist "%USERPROFILE%\.conda\envs\test\python.exe" (
         set PYTHON_PATH=%USERPROFILE%\.conda\envs\test\python.exe
-    ) else if exist "%USERPROFILE%\.conda\envs\fruitbasket\python.exe" (
-        set PYTHON_PATH=%USERPROFILE%\.conda\envs\fruitbasket\python.exe
+    ) else if exist "%USERPROFILE%\.conda\envs\eeg-retrieval\python.exe" (
+        set PYTHON_PATH=%USERPROFILE%\.conda\envs\eeg-retrieval\python.exe
     ) else (
         set PYTHON_PATH=python
     )

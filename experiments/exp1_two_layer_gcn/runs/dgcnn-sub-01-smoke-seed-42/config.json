@@ -1,6 +1,6 @@
 {
-  "data_root": "/sc/home/aman.raut/team-fruitbasket-eeg-mindreading-challenge",
-  "output_root": "/sc/home/aman.raut/team-fruitbasket-eeg-mindreading-challenge/experiments/exp1_two_layer_gcn/runs",
+  "data_root": "/sc/home/aman.raut/eeg-audiovisual-retrieval",
+  "output_root": "/sc/home/aman.raut/eeg-audiovisual-retrieval/experiments/exp1_two_layer_gcn/runs",
   "run_name": "dgcnn-sub-01-smoke-seed-42",
   "architecture": "dgcnn",
   "subject": 1,

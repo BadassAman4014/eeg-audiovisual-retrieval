@@ -4,7 +4,7 @@ $RepoRoot = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 Set-Location $RepoRoot
 
 Write-Host "======================================================================" -ForegroundColor Cyan
-Write-Host "  TEAM FRUITBASKET: FULL GPU PIPELINE (POWERSHELL)" -ForegroundColor Cyan
+Write-Host "  EEG AUDIOVISUAL RETRIEVAL: FULL GPU PIPELINE (POWERSHELL)" -ForegroundColor Cyan
 Write-Host "======================================================================" -ForegroundColor Cyan
 
 $ScriptsDir = Join-Path $RepoRoot "scripts"
