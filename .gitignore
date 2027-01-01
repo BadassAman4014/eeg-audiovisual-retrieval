@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Run outputs and raw datasets
+outputs/
+data/
+data.zip
+*.mp4
+
+# Large binary assets (hosted on Hugging Face Hub, not Git)
+weights/
+features/
+scores/
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy

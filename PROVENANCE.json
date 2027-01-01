@@ -1,0 +1,49 @@
+{
+  "name": "eeg-audiovisual-retrieval",
+  "version": "1.0.0",
+  "license": "CC-BY-NC-4.0",
+  "data_exclusions": [
+    "No raw EEG recordings are distributed in this repository.",
+    "No stimulus videos or extracted video frames are distributed.",
+    "No withheld blind test correspondences (sub-05/sub-06) are included or read."
+  ],
+  "third_party_sources": [
+    {
+      "name": "Meta FAIR universal-brain-base",
+      "repo": "facebook/universal-brain-base",
+      "usage": "Foundation EEG encoder for 5-fold CV benchmark and LP-FT ensemble branch (10% weight)"
+    },
+    {
+      "name": "SparrKULee / ICASSP 2023 Auditory EEG Decoding Challenge",
+      "usage": "Whisper-small PCA-64 basis used in audio_features_50hz.npy",
+      "citation": "Accou et al. (2024), Data 9(8), 94, DOI: 10.3390/data9080094",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "THINGS-EEG2",
+      "usage": "Pretraining starting checkpoints in weights/pretrained_things/",
+      "citation": "Gifford et al. (2022), NeuroImage 264:119754, OSF: 3jk45",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "openai/whisper-base",
+      "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "openai/whisper-small",
+      "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "facebook/dinov2-base",
+      "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "license": "MIT"
+    }
+  ]
+}

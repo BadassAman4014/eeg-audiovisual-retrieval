@@ -1,0 +1,26 @@
+{
+  "model": "facebook/universal-brain-base",
+  "sample_rate_hz": 200,
+  "window_samples": 600,
+  "band_hz": [0.1, 75.0],
+  "notch_hz": [50.0, 60.0],
+  "montage": "colin27_1020",
+  "n_tokens": 102,
+  "token_dim": 768,
+  "frozen_seeds": [0, 1, 2, 3],
+  "lpft": {
+    "seeds": [0, 1],
+    "warmup_epochs": 2,
+    "max_epochs": 10,
+    "patience": 3,
+    "batch": 64,
+    "lr_lp": 0.0008,
+    "lr_enc": 0.00002,
+    "lr_head": 0.0003,
+    "inner_fraction": 0.1
+  },
+  "cv": {
+    "n_folds": 5,
+    "seed": 2026
+  }
+}
