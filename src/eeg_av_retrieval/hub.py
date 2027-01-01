@@ -41,6 +41,7 @@ def push_to_hub(
         commit_message=commit_message,
         allow_patterns=include_only,
         ignore_patterns=[
+            ".gitignore",
             "data/*",
             "data.zip",
             "outputs/*",
